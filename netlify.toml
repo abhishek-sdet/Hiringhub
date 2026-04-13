@@ -1,0 +1,8 @@
+[build]
+  publish = "dist"
+  command = "VITE_SUPABASE_URL=$Supabase_URL VITE_SUPABASE_ANON_KEY=$Anon_Key npm run build"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-inter antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .no-line-card {
+    @apply bg-surface-container-lowest rounded-stitch;
+  }
+
+  .interactive-surface {
+    @apply transition-all duration-200 hover:bg-surface-container-high cursor-pointer;
+  }
+
+  .glass-panel {
+    @apply bg-surface-variant/70 backdrop-blur-[12px];
+  }
+
+  .cta-primary {
+    @apply bg-gradient-to-br from-primary to-primary-container text-white px-6 py-2 rounded-stitch font-medium transition-opacity hover:opacity-90;
+  }
+
+  .section-boundary {
+    @apply bg-surface-container-low p-8;
+  }
+
+  .workspace-surface {
+    @apply bg-surface-container-highest flex-1 overflow-auto;
+  }
+}
+
+/* Embedded Micro-Signature (Ink Style) */
+.app-signature {
+    position: fixed;
+    bottom: 24px;
+    right: 16px;
+    font-family: 'Dancing Script', cursive; 
+    font-size: 1.3rem;
+    color: rgba(11, 28, 48, 0.25); /* More subtle ink-like color */
+    z-index: 10000; 
+    pointer-events: none;
+    user-select: none;
+    transform: rotate(-5deg); /* Handwritten angle */
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8), -1px -1px 2px rgba(255, 255, 255, 0.8);
+    filter: drop-shadow(0px 2px 4px rgba(0,0,0,0.05));
+}
